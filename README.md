@@ -166,11 +166,34 @@ Additional validation across future seasons would help establish whether the obs
 
 ## Reproducibility
 
-The research notebooks document the data preparation, feature engineering, statistical modeling, sensitivity analyses, data quality checks, and interactive visualization pipeline.
+The complete analytical workflow, from data collection and preparation to generation of the final interactive visualization, is documented across four Jupyter notebooks.
 
-The published HTML contains embedded visualization data and can be explored without running the Python notebooks.
+### Research Notebooks
 
-Reproducing the complete analysis requires the underlying NBA datasets, the appropriate Python environment, and the corresponding research output files.
+| Notebook | Description |
+|---|---|
+| [01 — Data Collection and Preparation](notebooks/01_Data_Collection_and_Preparation.ipynb) | Data collection, preprocessing, player identity reconciliation, feature construction, and dataset preparation. |
+| [02 — Lineup Model Investigation](notebooks/02_Lineup_Model_Investigation.ipynb) | Predictive modeling, matched-lineup comparisons, statistical inference, and robustness analyses. |
+| [03 — Data Quality Audit](notebooks/03_Data_Quality_Audit.ipynb) | Dataset integrity, historical feature coverage, merge validation, and assessment of data limitations. |
+| [04 — Final Visualization](notebooks/04_Final_Visualization.ipynb) | Construction of the interactive visualizations, research appendix, coordinated interactions, and HTML export. |
+
+### Reproducing the Analysis
+
+The notebooks are intended to be executed sequentially. Data collection and live API requests are disabled by default to prevent unnecessary requests and protect existing data snapshots. Users can configure their local data directory and enable the relevant collection procedures in Notebook 01 as needed.
+
+Player identities are reconciled across statistical endpoints using numeric player and team identifiers to prevent inconsistent naming conventions from generating fragmented records.
+
+### Data Availability
+
+The original and processed NBA data snapshots are retained locally and are not distributed in this repository due to third-party data redistribution considerations. The accompanying notebooks document the collection procedures, preprocessing methodology, expected file structure, and validation checks necessary to reconstruct the analytical datasets.
+
+Because NBA statistical endpoints may change over time, newly retrieved data may differ from the original snapshots used in this project. Exact numerical reproduction requires access to those original snapshots.
+
+The published HTML contains embedded visualization data and can be explored without downloading the underlying datasets, installing Python, or executing the notebooks.
+
+### Licensing
+
+The MIT license applies to original project code only and does not extend to third-party data, trademarks, team logos, or player imagery. All NBA statistics and associated imagery remain subject to their respective ownership and usage terms.
 
 ## Authors
 
