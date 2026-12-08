@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+
+# Jupyter and Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Local NBA data and caches
+nba_data/
+data/raw/
+data/processed/
+_cache/
+nba_role_cache/
+
+# Temporary website exports
+index_corrected.html
+index_final_test.html
+
+# Environment variables
+.env
+
